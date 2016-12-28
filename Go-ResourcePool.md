@@ -38,7 +38,7 @@ import "pool";
 
 type resource_pool struct {
   index *pool.IndexPoolWrapper{};
-  resources []*resource;
+  resources []*Resource;
 }
 
 type Resource struct {
