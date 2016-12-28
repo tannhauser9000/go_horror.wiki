@@ -1,6 +1,7 @@
 * [[Mistery]]
     * [[Go Random]]
     * [[Go Lock]]
+    * [[Go Error]]
 * [[Filed]]
     * [[Go Resource Pool]]
     * [[Go String]]
