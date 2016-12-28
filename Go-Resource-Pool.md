@@ -4,7 +4,7 @@ During my first try of go, I didn't realize that beyond the easy access of golan
 
 As a result, I got lots of memory leakage after my program runs for sometime.
 
-Thus, the old dog of resource poll comes to save my day once again...
+Thus, the old dog of resource pool comes to save my day once again...
 
 ```
 package pool;
