@@ -1,1 +1,2 @@
-Categories...
+* [[Mistery]]
+* [[Case Closed]]
