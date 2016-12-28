@@ -46,15 +46,21 @@ type Resource struct {
   /* per task/request resource share, such as slices, connections, etc. */
 }
 
-var rp resource_pool;
+/* constants */
+const default_size = 10;
 
-func init_resources (size int) {
+/* global variables */
+var rp resource_pool;
+var init bool;
+
+func init_resources (size int) (error) {
   rp.index = &pool.IndexPoolWrapper{};
   rp.resources = make([]*resource, size);
   for i := 0; i < size; i++ {
     rp.resources[i] = new_resource();
     (*rp.resources[i]).index = i;
   }
+  /* some error handling */
 }
 
 func new_resource () (*Resource) {
@@ -63,16 +69,33 @@ func new_resource () (*Resource) {
   return rc;
 }
 
-func GetResource() (*Resource) {
+func InitResource(size int) (error) {
+  err := init_resources(size);
+  if err == nil {
+    init = true;
+  }
+  return err;
+}
+
+func GetResource() (*Resource, error) {
+  if !init {
+    err := init_resources(default_size);
+    if err == nil {
+      return nil, err;
+    }
+    init = true
+  }
   index := rp.index.GetIndex();
   if index != (*rp.resources[index]).index {
     /* print some logs */
     (*rp.resources[index]).index = index;
   }
-  return rp.resources[index];
+  return rp.resources[index], nil;
 }
 
 func (rc *Resource) FreeResource() {
-  rp.index.FreeIndex((*rc).index);
+  if init {
+    rp.index.FreeIndex((*rc).index);
+  }
 }
 ```
