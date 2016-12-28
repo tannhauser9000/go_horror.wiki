@@ -1,1 +1,32 @@
-#`Rand.Int31n(int32(65536))` Returns The Same (Set of) Result for Different Seeds...
+#Same Result of Random Generator...
+
+Following source code in my program get the same `rands` every time...
+```
+func some_handler () {
+  ...
+  some_handler_1();
+  ...
+  some_handler_2();
+  ...
+}
+
+func some_handler_1() {
+  ...
+  rand.Seed(time.Now().UnixNano();
+  time.Sleep(time.Millisecond * time.Duration(rand.Int63n(int64(100))));
+  ...
+}
+
+func some_handler_2() {
+  ...
+  rand.Seed(time.Now().UnixNano();
+  rands := uint16(0);
+  for {
+    rands = uint16(rand.Int31n{int32(65536)));
+    if rands != uint16(0) {
+      break;
+    }
+  }
+  ...
+}
+```
