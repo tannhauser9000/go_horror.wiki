@@ -55,6 +55,7 @@ var init bool;
 
 func init_resources (size int) (error) {
   rp.index = &pool.IndexPoolWrapper{};
+  rp.index.InitIndexPool();
   rp.resources = make([]*resource, size);
   for i := 0; i < size; i++ {
     rp.resources[i] = new_resource();
