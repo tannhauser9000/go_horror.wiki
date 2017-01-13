@@ -16,7 +16,7 @@ func (s *WebSite) HandleRequest(...) {
 
 However, `(*mgo.Session).Copy()` returns a new `(*mgo.Session)`, it downgrades the throughput and makes my service unable to contact the MongoDB under stress test.
 
-If the `mgo.DialInfo` will not change over the lifecycle of you program, I suggest the following approach uses [[Go Resource Pool]]...
+If the `mgo.DialInfo` will not change over the lifecycle of you program, I suggest the following approach adopting [[Go Resource Pool]]...
 ```
 type MgoPool struct {
   index *pool.IndexPoolWrapper;
