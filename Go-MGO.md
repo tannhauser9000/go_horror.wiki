@@ -18,6 +18,7 @@ However, `(*mgo).Session.Copy()` returns a new `(*mgo).Session`, it downgrades t
 
 If the `mgo.DialInfo` will not change over the lifecycle of you program, my suggestion is the following approach adopting [[Go Resource Pool]]...
 ```
+package mgoutil;
 /* mgo pool structure */
 type MgoPool struct {
   index *pool.IndexPoolWrapper;
@@ -84,15 +85,21 @@ func (m *Mgo) FreeMgo() {
   mp.index.FreeIndex((*m).index);
   return;
 }
+
+/* get a *mgo.Session */
+func (m *Mgo) FreeMgo() (*mgo.Session) {
+  return (*m).session;
+}
 ```
 
 and use the following code to access MongoDB...
 
 ```
+import mgo_utils;
 func some_function() () {
-  m := GetMgo();
+  m := mgo_utils.GetMgo();
   defer m.FreeMgo()
-  session := (*m).session;
+  session := (*m).GetSession();
   /* do your query here */
 }
 ```
