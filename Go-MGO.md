@@ -1,4 +1,4 @@
-For `*mgo.Session`, [Gustavo](http://stackoverflow.com/questions/26574594/best-practice-to-maintain-a-mgo-session) suggested the following usage for session management:
+For `*mgo.Session`, [Gustavo](http://stackoverflow.com/questions/26574594/best-practice-to-maintain-a-mgo-session) suggested the following usage for connection management:
 ```
 type DataStore struct {
     session *mgo.Session
@@ -14,11 +14,9 @@ func (s *WebSite) HandleRequest(...) {
 }
 ```
 
-However, `(*mgo.Session).Copy()` returns a new `(*mgo.Session)`, which requires the MongoDB server to hold additional stack for the specific session.
+However, `(*mgo.Session).Copy()` returns a new `(*mgo.Session)`, it downgrades the throughput and makes my service unable to contact the MongoDB under stress test.
 
-As a result, it downgrades the throughput and makes my service unable to contact the MongoDB.
-
-If the `mgo.DialInfo` will not change over the lifecycle of you program, I suggest the following approach...
+If the `mgo.DialInfo` will not change over the lifecycle of you program, I suggest the following approach uses [[Go Resource]]...
 ```
 type MgoPool struct {
   index *pool.IndexPoolWrapper;
