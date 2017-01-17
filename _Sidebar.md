@@ -6,6 +6,6 @@
     * [[Go Compile]]
     * [[Go Kafka/Sarama]]
     * [[Go Memcached]]
-    * [[Go MGO]]
+    * [[Go Mgo]]
     * [[Go Resource Pool]]
     * [[Go String]]
