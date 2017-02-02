@@ -21,3 +21,4 @@ func main() {
 ```
 
 Another approach found by [Nick](http://stackoverflow.com/questions/28551043/golang-cast-memory-to-struct).
+Yet another approach found by [Nick](https://github.com/bep/gosandbox/tree/master/unsafestrings).
