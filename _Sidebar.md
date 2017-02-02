@@ -8,5 +8,6 @@
     * [[Go Kafka/Sarama]]
     * [[Go Memcached]]
     * [[Go Mgo]]
+    * [[Go Reference]]
     * [[Go Resource Pool]]
     * [[Go String]]
