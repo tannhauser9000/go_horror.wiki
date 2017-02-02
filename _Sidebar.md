@@ -4,6 +4,7 @@
     * [[Go Random]]
 * [[Filed]]
     * [[Go Compile]]
+    * [[Go Interface]]
     * [[Go Kafka/Sarama]]
     * [[Go Memcached]]
     * [[Go Mgo]]
