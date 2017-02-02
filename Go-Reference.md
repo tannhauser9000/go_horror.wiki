@@ -19,3 +19,5 @@ func main() {
   fmt.Printf("string: %s\n", *bf)
 }
 ```
+
+Another approach found by [Nick](http://stackoverflow.com/questions/28551043/golang-cast-memory-to-struct).
