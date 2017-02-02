@@ -1,0 +1,21 @@
+#Go Reference
+
+Not sure if the following code casts a `string` pointer to a `[]byte` pointer without memory copy...
+
+```golang
+package main
+
+import (
+	"fmt"
+	"unsafe"
+)
+
+func main() {
+  str := "test";
+  fmt.Printf("str: %v\n", unsafe.Pointer(&str));
+  var bf *[]byte;
+  bf = (*[]byte)(unsafe.Pointer(&str));
+  fmt.Printf("byte[]: %v\n", unsafe.Pointer(bf));
+  fmt.Printf("string: %s\n", *bf)
+}
+```
