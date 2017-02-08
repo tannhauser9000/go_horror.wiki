@@ -6,7 +6,7 @@
 * [[Filed]]
     * [[Go Compile]]
     * [[Go Interface]]
-    * [[Go Kafka/Sarama]]
+    * [[Go Kafka/Sarama (Editing)]]
     * [[Go Memcached]]
     * [[Go Mgo]]
     * [[Go Mgo Find&Modify]]
