@@ -20,7 +20,6 @@ func do_main_logic() (error) {
   };
   match := &bson.M{};
   res := &bson.M{};
-  src := &bson.M{};
   for _, v := range schema {
     /* some function to update target and change of findAndModify */
     update_criteria(v, match, change);
