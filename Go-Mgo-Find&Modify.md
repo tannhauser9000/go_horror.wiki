@@ -56,8 +56,8 @@ func do_main_logic() (error) {
   res := &bson.M{};
   src := &bson.M{};
   for _, v := range schema {
+    /* some function to update target and change of findAndModify */
     update_criteria(v, match, change);
-    log.Printf("matching: (%v), fixing: (%v)\n", match, change);
     itr := c_in.Find(*match).Iter();
     for itr.Next(src) {
       _, err := c_in.Find(bson.M{"_id": (*src)["_id"]}).Apply(*change, res);   
