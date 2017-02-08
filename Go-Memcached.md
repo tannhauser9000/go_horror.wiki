@@ -1,0 +1,3 @@
+GoLang memcached client for domain socket of [kklis](https://github.com/kklis/gomemcache) could cause my program unstable.
+
+However, I removed the package and have no time to investigate the root cause, it remains unsolved...
