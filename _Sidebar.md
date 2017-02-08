@@ -11,4 +11,4 @@
     * [[Go Mgo]]
     * [[Go Mgo Find&Modify]]
     * [[Go Resource Pool]]
-    * [[Go String]]
+    * [[Go String (Editing)]]
