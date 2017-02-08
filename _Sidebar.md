@@ -9,5 +9,6 @@
     * [[Go Kafka/Sarama]]
     * [[Go Memcached]]
     * [[Go Mgo]]
+    * [[Go Mgo Find&Modify]]
     * [[Go Resource Pool]]
     * [[Go String]]
