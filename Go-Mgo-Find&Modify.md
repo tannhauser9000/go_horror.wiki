@@ -9,8 +9,10 @@ func do_main_logic() (error) {
   if err != nil {
     return err;
   }
+  /* get a mongo client from my mongo client pool */
   m := mp.GetMgo();
   defer mp.FreeMgo(m);
+  /* target collection to change */
   collection := "total_" + opts.date;
   c_in := (*m).Session.DB(opts.db).C(collection);
   change := &mgo.Change{
