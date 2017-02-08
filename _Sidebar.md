@@ -5,7 +5,7 @@
     * [[Go Random]]
     * [[Go Reference]]
 * [[Filed]]
-    * [[Go Compile]]
+    * [[Go Compile (Editing)]]
     * [[Go Interface]]
     * [[Go Kafka/Sarama (Editing)]]
     * [[Go Mgo]]
