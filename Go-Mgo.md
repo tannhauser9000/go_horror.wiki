@@ -87,7 +87,7 @@ func (m *Mgo) FreeMgo() {
 }
 
 /* get a *mgo.Session */
-func (m *Mgo) FreeMgo() (*mgo.Session) {
+func (m *Mgo) GetSession() (*mgo.Session) {
   return (*m).session;
 }
 ```
