@@ -52,10 +52,10 @@ func some_handler_1() {
 
 func some_handler_2() {
   ...
-  rnd := rand.New(rnd.NewSource(time.Now().UnixNano()));
+  rnd := rand.New(rand.NewSource(time.Now().UnixNano()));
   rands := uint16(0);
   for {
-    rands = uint16(rnd.Int31n{int32(65536)));
+    rands = uint16(rnd.Int31n(int32(65536)));
     if rands != uint16(0) {
       break;
     }
