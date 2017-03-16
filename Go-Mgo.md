@@ -1,4 +1,4 @@
-Updated document comes here (Go Mgo - 2).
+Updated document comes here [[Go Mgo - 2]].
 
 For `*mgo.Session`, [Gustavo](http://stackoverflow.com/questions/26574594/best-practice-to-maintain-a-mgo-session) suggested the following usage for connection management:
 ```
