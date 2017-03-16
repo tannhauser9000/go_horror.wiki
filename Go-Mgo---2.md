@@ -2,6 +2,7 @@ After a period of testing, my final approach in [[Go Mgo]] can lead to unstable 
 
 So I combine the two approaches in [[Go Mgo]] and my service works just fine now, keep tracing...
 
+```golang
 package mgoutil;
 /* mgo pool structure */
 type MgoPool struct {
