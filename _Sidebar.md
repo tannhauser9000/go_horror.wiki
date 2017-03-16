@@ -9,6 +9,7 @@
     * [[Go Interface]]
     * [[Go Kafka/Sarama (Editing)]]
     * [[Go Mgo]]
+    * [[Go Mgo - 2]]
     * [[Go Mgo Find&Modify]]
     * [[Go Resource Pool]]
     * [[Go String (Editing)]]
