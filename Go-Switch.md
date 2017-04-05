@@ -37,6 +37,8 @@ BenchmarkElif9-16       1000000000               1.92 ns/op
 After a few tries, I find out the major performance issue occurs at `else if` statement while `if else` statement is ok.
 So... try staying away from `if else if else if else if else ` chain... :p
 
+BTW, according to (Josh)[https://groups.google.com/forum/#!topic/golang-nuts/wILXHTBdEig] and (Laurel)[http://stackoverflow.com/questions/6805026/is-switch-faster-than-if], modern compiler seems to compile switch case into jump table with complexity `O(log N)` (binary search).
+
 ```golang
 package main;
 
