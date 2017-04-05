@@ -1,6 +1,7 @@
 I'm curious about performance of switch case and if-elif chain, so I make a little experiment, here is my result.
 (Please find the tail of this article for the source code.)
 
+```
 BenchmarkSwitch0-16     2000000000               0.82 ns/op
 BenchmarkSwitch1-16     2000000000               1.26 ns/op
 BenchmarkSwitch2-16     2000000000               0.86 ns/op
@@ -31,6 +32,7 @@ BenchmarkElif6-16       1000000000               2.08 ns/op
 BenchmarkElif7-16       1000000000               2.03 ns/op
 BenchmarkElif8-16       1000000000               2.13 ns/op
 BenchmarkElif9-16       1000000000               1.92 ns/op
+```
 
 After a few tries, I find out the major performance issue occurs at `else if` statement while `if else` statement is ok.
 So... try staying away from `if else if else if else if else ` chain... :p
